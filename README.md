@@ -67,9 +67,11 @@ Tesnya memeriksa aturan game dan daftar kata. Tampilan halaman belum punya tes o
 | `main.js` | Menghubungkan input, aturan game, dan halaman |
 | `kata.js` | Daftar jawaban dan kata tambahan |
 | `kata-tebakan.js` | Kata dari Wordnet Bahasa yang boleh dipakai menebak |
+| `kata-hunspell.js` | Kata dari kamus ejaan hunspell-id yang boleh dipakai menebak |
 | `logika.test.js` | Tes aturan game |
 | `kata.test.js` | Tes daftar kata |
 | `LISENSI-KATA.txt` | Lisensi Wordnet Bahasa |
+| `LISENSI-HUNSPELL.txt` | Lisensi hunspell-id |
 
 ## Cara kerjanya
 
@@ -106,7 +108,8 @@ Jalankan `npm test` setelahnya untuk memastikan panjang katanya benar dan tidak 
 
 ## Keterbatasan
 
-- Sebagian kata Melayu ikut diterima, dan beberapa kata Indonesia yang umum belum ada di daftar.
+- Daftar tebakan berisi hampir 8.000 kata, tapi sebagian kata gaul dan kata berimbuhan belum ada. Nama orang dan tempat memang tidak dimasukkan.
+- Sebagian kata Melayu dan kata yang jarang dipakai ikut diterima sebagai tebakan.
 - Daftar jawaban bisa dilihat siapa saja lewat alat developer di browser, karena seluruh game berjalan di sisi pemain.
 - Permainan yang sedang berjalan hilang kalau halaman dimuat ulang.
 
@@ -119,6 +122,8 @@ Jalankan `npm test` setelahnya untuk memastikan panjang katanya benar dan tidak 
 
 ## Sumber kata dan lisensi
 
-Kata di `kata-tebakan.js` diambil dari [Wordnet Bahasa](https://wn-msa.sourceforge.net/) melalui [Open Multilingual Wordnet](https://github.com/omwn/omw-data/tree/main/wns/msa), lalu disaring jadi kata 5 huruf. Data itu berlisensi MIT, dan teks lengkapnya ada di [`LISENSI-KATA.txt`](LISENSI-KATA.txt).
+**Wordnet Bahasa.** Kata di `kata-tebakan.js` diambil dari [Wordnet Bahasa](https://wn-msa.sourceforge.net/) melalui [Open Multilingual Wordnet](https://github.com/omwn/omw-data/tree/main/wns/msa), lalu disaring jadi kata 5 huruf. Data itu berlisensi MIT, dan teks lengkapnya ada di [`LISENSI-KATA.txt`](LISENSI-KATA.txt).
 
-Kode game ini belum diberi lisensi.
+**hunspell-id.** Kata di `kata-hunspell.js` diambil dari [kamus ejaan hunspell-id](https://github.com/shuLhan/hunspell-id), lalu disaring dengan cara yang sama. File itu berlisensi LGPL versi 3, dan teks lengkapnya ada di [`LISENSI-HUNSPELL.txt`](LISENSI-HUNSPELL.txt).
+
+Kode game ini sendiri belum diberi lisensi.

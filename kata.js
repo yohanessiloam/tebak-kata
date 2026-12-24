@@ -1,3 +1,4 @@
+import { KATA_HUNSPELL } from "./kata-hunspell.js";
 import { KATA_WORDNET } from "./kata-tebakan.js";
 
 // Mengubah teks "RUMAH BULAN ..." jadi array ["RUMAH", "BULAN", ...].
@@ -33,12 +34,13 @@ TIMUR TINTA TIPIS TOMAT TUGAS TUKAR TULIS TUMIT TUNAS TUPAI TUTUP UDANG
 UDARA UJUNG UMPAN USAHA UTARA WAJAH WAKTU WANGI WARGA WARNA ZAMAN ZEBRA
 `);
 
-// Kata umum yang tidak ada di Wordnet Bahasa. Tambah di sini kalau ada
-// kata yang seharusnya diterima.
+// Kata umum yang tidak ada di kedua kamus. Tambah di sini kalau ada kata
+// yang seharusnya diterima.
 const KATA_TAMBAHAN = pecahKata(`
-ANTAR ANTRE ANYAM AWASI BAHWA BELAI BOCAH DADAR DEBAR DOYAN ENTAH GAPAI
-IKUTI KAKEK KALAU KAPAN KEPIK KERAN NGGAK NYALI PECEL PINUS PUKAT PUKIS
-RAWON SAWIT SEMIR SETOR TAWON TEMPE UNTUK YAITU
+AJARI AMATI APAAN AWASI BENER CEPET DAPET DIISI DIUJI GOKIL IBUKU IBUMU
+IKUTI JADUL JAUHI JEANS KARNA LALUI LEMOT LUKAI MALES MIKIR NAIKI NANYA
+NGGAK NODAI NYARI NYOBA OBATI PIZZA PUKIS SALAD SEJAM SELFI SEREM SUKAI
+SUSHI TEMEN TEMUI TUAKU ULTRA
 `);
 
 // Semua kata yang boleh dipakai untuk menebak.
@@ -46,4 +48,5 @@ export const DAFTAR_KATA = new Set([
   ...JAWABAN,
   ...KATA_TAMBAHAN,
   ...pecahKata(KATA_WORDNET),
+  ...pecahKata(KATA_HUNSPELL),
 ]);

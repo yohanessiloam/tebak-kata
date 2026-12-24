@@ -19,7 +19,13 @@ test("semua jawaban bisa ditebak", () => {
 });
 
 test("kata umum di luar daftar jawaban tetap diterima", () => {
-  for (const kata of ["UNTUK", "SUDAH", "KALAU", "HARUS", "ABADI"]) {
+  const contoh = [
+    "UNTUK", "SUDAH", "KALAU", "HARUS", "ABADI", // kata dasar
+    "JAMBU", "BAKMI", "PECAL", "DODOL", // makanan
+    "TEMUI", "AJARI", "OBATI", // berimbuhan
+    "GALAU", "BAPER", "CAPEK", // sehari-hari
+  ];
+  for (const kata of contoh) {
     assert.ok(DAFTAR_KATA.has(kata), `${kata} belum ada`);
   }
 });
