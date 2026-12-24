@@ -2,6 +2,8 @@
 
 Game tebak kata 5 huruf dalam bahasa Indonesia, terinspirasi dari Wordle. Dibuat dengan HTML, CSS, dan JavaScript murni, tanpa framework dan tanpa proses build.
 
+**[Mainkan di browser](https://yohanessiloam.github.io/tebak-kata/)**, di laptop atau HP, tanpa instal apa pun.
+
 Proyek ini juga jadi bahan belajar ngoding, jadi kodenya sengaja dibuat sederhana dan diberi komentar.
 
 <img src="gambar/tampilan.png" alt="Papan permainan setelah menang: tebakan TIKUS lalu BATUK" width="300">
@@ -86,6 +88,10 @@ Aturan game ada di `logika.js`:
 | `statusGame(riwayat, jawaban)` | `"main"`, `"menang"`, atau `"kalah"` |
 
 `periksaTebakan` bekerja dalam dua putaran supaya huruf dobel dihitung dengan benar. Putaran pertama menandai huruf hijau dan mencoretnya dari jawaban. Putaran kedua mencari huruf kuning dari huruf yang tersisa.
+
+## Memperbarui versi online
+
+Game ini di-host di GitHub Pages dari branch `main`. Setiap `git push` ke `main` otomatis memperbarui situsnya, biasanya dalam beberapa menit.
 
 ## Mengubah game
 
