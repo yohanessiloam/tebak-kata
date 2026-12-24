@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tebak Kata</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Tebak Kata</h1>
+
+    <main>
+      <p class="pesan" role="status"></p>
+
+      <!-- Warna dan huruf di baris 1 cuma contoh, dihapus di tahap 3. -->
+      <div class="papan">
+        <!-- Baris 1 -->
+        <div class="kotak kuning">T</div>
+        <div class="kotak abu">I</div>
+        <div class="kotak kuning">K</div>
+        <div class="kotak hijau">U</div>
+        <div class="kotak abu">S</div>
+        <!-- Baris 2 -->
+        <div class="kotak"></div>
+        <div class="kotak"></div>
+        <div class="kotak"></div>
+        <div class="kotak"></div>
+        <div class="kotak"></div>
+        <!-- Baris 3 -->
+        <div class="kotak"></div>
+        <div class="kotak"></div>
+        <div class="kotak"></div>
+        <div class="kotak"></div>
+        <div class="kotak"></div>
+        <!-- Baris 4 -->
+        <div class="kotak"></div>
+        <div class="kotak"></div>
+        <div class="kotak"></div>
+        <div class="kotak"></div>
+        <div class="kotak"></div>
+        <!-- Baris 5 -->
+        <div class="kotak"></div>
+        <div class="kotak"></div>
+        <div class="kotak"></div>
+        <div class="kotak"></div>
+        <div class="kotak"></div>
+        <!-- Baris 6 -->
+        <div class="kotak"></div>
+        <div class="kotak"></div>
+        <div class="kotak"></div>
+        <div class="kotak"></div>
+        <div class="kotak"></div>
+      </div>
+
+      <button type="button" class="main-lagi" hidden>Main lagi</button>
+    </main>
+
+    <div class="keyboard">
+      <div class="baris">
+        <button type="button" data-tombol="Q">Q</button>
+        <button type="button" data-tombol="W">W</button>
+        <button type="button" data-tombol="E">E</button>
+        <button type="button" data-tombol="R">R</button>
+        <button type="button" data-tombol="T" class="kuning">T</button>
+        <button type="button" data-tombol="Y">Y</button>
+        <button type="button" data-tombol="U" class="hijau">U</button>
+        <button type="button" data-tombol="I" class="abu">I</button>
+        <button type="button" data-tombol="O">O</button>
+        <button type="button" data-tombol="P">P</button>
+      </div>
+      <div class="baris">
+        <button type="button" data-tombol="A">A</button>
+        <button type="button" data-tombol="S" class="abu">S</button>
+        <button type="button" data-tombol="D">D</button>
+        <button type="button" data-tombol="F">F</button>
+        <button type="button" data-tombol="G">G</button>
+        <button type="button" data-tombol="H">H</button>
+        <button type="button" data-tombol="J">J</button>
+        <button type="button" data-tombol="K" class="kuning">K</button>
+        <button type="button" data-tombol="L">L</button>
+      </div>
+      <div class="baris">
+        <button type="button" data-tombol="ENTER" class="lebar">Enter</button>
+        <button type="button" data-tombol="Z">Z</button>
+        <button type="button" data-tombol="X">X</button>
+        <button type="button" data-tombol="C">C</button>
+        <button type="button" data-tombol="V">V</button>
+        <button type="button" data-tombol="B">B</button>
+        <button type="button" data-tombol="N">N</button>
+        <button type="button" data-tombol="M">M</button>
+        <button type="button" data-tombol="HAPUS" class="lebar">Hapus</button>
+      </div>
+    </div>
+  </body>
+</html>

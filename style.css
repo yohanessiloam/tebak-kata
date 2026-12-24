@@ -1,0 +1,144 @@
+/* Semua warna dikumpulkan di sini supaya gampang diganti. */
+:root {
+  --latar: #eef2f6;
+  --teks: #17202b;
+  --garis: #b4bfcc;
+  --kotak: #ffffff;
+  --tombol: #d3dbe5;
+  --hijau: #1f7a4d;
+  --kuning: #f2c230;
+  --abu: #626d7b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  padding: 1rem 0.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  background: var(--latar);
+  color: var(--teks);
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.75rem;
+  line-height: 1.2;
+}
+
+main {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.pesan {
+  min-height: 1.5rem;
+  margin: 0;
+  font-weight: 600;
+}
+
+/* Papan: 5 kolom sama lebar, barisnya mengikuti jumlah kotak. */
+.papan {
+  width: min(100%, 20rem, 40dvh);
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0.375rem;
+}
+
+.kotak {
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  border: 2px solid var(--garis);
+  border-radius: 6px;
+  background: var(--kotak);
+  font-size: 1.75rem;
+  font-weight: 700;
+}
+
+.keyboard {
+  width: min(100%, 32rem);
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
+}
+
+.baris {
+  display: flex;
+  justify-content: center;
+  gap: 0.3rem;
+}
+
+button {
+  border: 0;
+  border-radius: 6px;
+  background: var(--tombol);
+  color: inherit;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+button:hover {
+  filter: brightness(0.94);
+}
+
+button:focus-visible {
+  outline: 3px solid var(--teks);
+  outline-offset: 2px;
+}
+
+.baris button {
+  flex: 1;
+  min-width: 0;
+  max-width: 2.9rem;
+  height: 3.25rem;
+  padding: 0;
+}
+
+.baris .lebar {
+  flex: 1.6;
+  max-width: 4.6rem;
+  font-size: 0.8rem;
+}
+
+.main-lagi {
+  padding: 0.6rem 1.25rem;
+  background: var(--teks);
+  color: #ffffff;
+}
+
+/* Dipakai oleh kotak dan tombol keyboard. Ditulis paling akhir
+   supaya menang dari warna bawaan di atas. */
+.kotak.hijau,
+.baris .hijau {
+  background: var(--hijau);
+  border-color: var(--hijau);
+  color: #ffffff;
+}
+
+.kotak.kuning,
+.baris .kuning {
+  background: var(--kuning);
+  border-color: var(--kuning);
+  color: var(--teks);
+}
+
+.kotak.abu,
+.baris .abu {
+  background: var(--abu);
+  border-color: var(--abu);
+  color: #ffffff;
+}
